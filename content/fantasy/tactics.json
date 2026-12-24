@@ -1,0 +1,47 @@
+[
+  { "id": "brunna", "figure": "brunna", "name": "Brunna", "side": "hero", "hp": 24, "speed": 2, "reaction": "intercept",
+    "skills": [
+      { "id": "hammer", "name": "Hammer", "icon": "hammer", "kind": "melee", "type": "Blunt", "from": [1, 2], "reach": [1, 2], "damage": 6, "breaks": true, "text": "Ignores and breaks a raised shield" },
+      { "id": "hook", "name": "Hook", "icon": "hook", "kind": "melee", "type": "Blade", "from": [1, 2], "reach": [2, 3, 4], "damage": 4, "push": -2, "text": "Drags the target 2 places forward" },
+      { "id": "slam", "name": "Slam", "icon": "slam", "kind": "melee", "type": "Blunt", "from": [1], "reach": [1], "damage": 5, "push": 1, "inflict": "off-balance", "text": "Knocks the target back and off balance" }
+    ] },
+  { "id": "skib", "figure": "skib", "name": "Skib", "side": "hero", "hp": 16, "speed": 6, "reaction": "slip",
+    "skills": [
+      { "id": "stab", "name": "Stab", "icon": "knife", "kind": "melee", "type": "Blade", "from": [1, 2, 3], "reach": [1, 2], "damage": 4, "ambush": 5, "text": "+5 if the target is off balance or distracted" },
+      { "id": "roll", "name": "Cut and Roll", "icon": "roll", "kind": "melee", "type": "Blade", "from": [1, 2], "reach": [1], "damage": 7, "self_move": 2, "text": "Then rolls 2 places back" },
+      { "id": "sand", "name": "Sand", "icon": "sand", "kind": "trick", "from": [1, 2, 3, 4], "reach": [1, 2, 3], "damage": 0, "inflict": "distracted", "text": "The target cannot react until its next turn ends" }
+    ] },
+  { "id": "ilvane", "figure": "ilvane", "name": "Ilvane", "side": "hero", "hp": 14, "speed": 4, "reaction": "counterspell", "charges": 3,
+    "skills": [
+      { "id": "shot", "name": "Aimed Shot", "icon": "bow", "kind": "shot", "type": "Blade", "from": [3, 4], "reach": [2, 3, 4], "damage": 5, "text": "Strikes over the front" },
+      { "id": "frost", "name": "Frost Bolt", "icon": "frost", "kind": "spell", "type": "Frost", "from": [2, 3, 4], "reach": [1, 2, 3], "damage": 8, "inflict": "off-balance", "text": "Leaves the target off balance" },
+      { "id": "gust", "name": "Gust", "icon": "gust", "kind": "spell", "type": "Spirit", "from": [1, 2, 3, 4], "reach": [1, 2, 3], "damage": 4, "push": 2, "text": "Blows the target 2 places back" }
+    ] },
+  { "id": "tomas", "figure": "tomas", "name": "Tomas", "side": "hero", "hp": 20, "speed": 3, "reaction": "riposte",
+    "skills": [
+      { "id": "sword", "name": "Sword", "icon": "sword", "kind": "melee", "type": "Blade", "from": [1, 2], "reach": [1, 2], "damage": 6, "text": "A solid hit" },
+      { "id": "insult", "name": "Insult", "icon": "shout", "kind": "trick", "from": [1, 2, 3], "reach": [1, 2, 3, 4], "damage": 0, "push": -1, "taunt": true, "self_inflict": "braced", "text": "Pulls the target 1 forward and makes it attack Tomas, who raises his shield" },
+      { "id": "rally", "name": "Rally", "icon": "flag", "kind": "help", "from": [1, 2, 3, 4], "reach": [1, 2, 3, 4], "damage": 0, "heal": 4, "ready": true, "text": "Heals a friend and gives back their reaction" }
+    ] },
+
+  { "id": "thug", "figure": "thug", "name": "Thug", "side": "foe", "hp": 20, "speed": 3, "reaction": "parry", "reactions": 2, "weak": "Frost",
+    "skills": [
+      { "id": "club", "name": "Club", "icon": "hammer", "kind": "melee", "type": "Blunt", "from": [1, 2], "reach": [1, 2], "damage": 8, "weight": 3, "text": "" },
+      { "id": "shove", "name": "Shove", "icon": "slam", "kind": "melee", "type": "Blunt", "from": [1, 2], "reach": [1], "damage": 5, "push": 2, "inflict": "off-balance", "weight": 2, "text": "" },
+      { "id": "wreck", "name": "Wrecking Swing", "icon": "slam", "kind": "melee", "type": "Blunt", "from": [1, 2], "reach": [1, 2], "damage": 8, "area": true, "charge": true, "self_inflict": "off-balance", "weight": 2, "text": "" },
+      { "id": "raise", "name": "Raise Shield", "icon": "shield", "kind": "own", "from": [1, 2, 3, 4], "reach": [1, 2, 3, 4], "damage": 0, "inflict": "braced", "weight": 1, "text": "" }
+    ] },
+  { "id": "slinger", "figure": "slinger", "name": "Slinger", "side": "foe", "hp": 15, "speed": 5, "reaction": "duck", "reactions": 2, "weak": "Blunt",
+    "skills": [
+      { "id": "stone", "name": "Sling Stone", "icon": "bow", "kind": "shot", "type": "Blunt", "from": [2, 3, 4], "reach": [2, 3, 4], "damage": 7, "weight": 3, "text": "" },
+      { "id": "net", "name": "Net", "icon": "hook", "kind": "shot", "type": "Blade", "from": [2, 3, 4], "reach": [3, 4], "damage": 4, "push": -2, "inflict": "off-balance", "weight": 2, "text": "" },
+      { "id": "kick", "name": "Kick", "icon": "slam", "kind": "melee", "type": "Blunt", "from": [1], "reach": [1], "damage": 5, "self_move": 2, "weight": 1, "text": "" }
+    ] },
+  { "id": "hexer", "figure": "hexer", "name": "Hexer", "side": "foe", "hp": 17, "will": 2, "speed": 4, "reaction": "counterspell", "reactions": 1, "weak": "Blade",
+    "skills": [
+      { "id": "hex", "name": "Hex", "icon": "frost", "kind": "spell", "type": "Spirit", "from": [2, 3, 4], "reach": [1, 2, 3, 4], "damage": 7, "inflict": "shaken", "weight": 2, "text": "" },
+      { "id": "whisper", "name": "War Whisper", "icon": "flag", "kind": "help", "spell": true, "from": [2, 3, 4], "reach": [1, 2, 3, 4], "damage": 0, "heal": 6, "ready": true, "inflict": "furious", "weight": 2, "text": "" },
+      { "id": "ritual", "name": "Dark Ritual", "icon": "frost", "kind": "spell", "type": "Spirit", "from": [2, 3, 4], "reach": [1, 2, 3, 4], "damage": 8, "area": true, "charge": true, "weight": 3, "text": "" },
+      { "id": "jab", "name": "Staff Jab", "icon": "slam", "kind": "melee", "type": "Blunt", "from": [1], "reach": [1], "damage": 4, "self_move": 2, "weight": 1, "text": "" }
+    ] }
+]

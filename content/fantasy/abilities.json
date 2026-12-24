@@ -1,0 +1,17 @@
+[
+  { "id": "hammer-blow", "name": "Hammer Blow", "kind": "attack", "weapon": true, "type": "Blunt", "stat": "strength" },
+  { "id": "forge-breath", "name": "Forge Breath", "kind": "attack", "area": true, "type": "Fire", "stat": "constitution", "dice": "2d4" },
+  { "id": "shield-wall", "name": "Shield Wall", "kind": "protect", "allies": 3, "damageTaken": 0.25, "rest": true },
+
+  { "id": "backstab", "name": "Backstab", "kind": "attack", "weapon": true, "type": "Blade", "stat": "dexterity" },
+  { "id": "stolen-wand", "name": "Stolen Wand", "kind": "attack", "type": "Lightning", "stat": "dexterity", "dice": "2d6" },
+  { "id": "smoke", "name": "Smoke", "kind": "blind", "amount": 4 },
+
+  { "id": "aimed-shot", "name": "Aimed Shot", "kind": "attack", "weapon": true, "type": "Blade", "stat": "dexterity" },
+  { "id": "frost-bolt", "name": "Frost Bolt", "kind": "attack", "type": "Frost", "stat": "intelligence", "dice": "2d6" },
+  { "id": "mend", "name": "Mend", "kind": "heal", "dice": "1d6", "stat": "wisdom" },
+
+  { "id": "bold-swing", "name": "Bold Swing", "kind": "attack", "weapon": true, "type": "Blade", "stat": "strength", "modifier": 1 },
+  { "id": "rebuke", "name": "Rebuke", "kind": "attack", "type": "Spirit", "stat": "charisma", "dice": "1d10" },
+  { "id": "rally", "name": "Rally", "kind": "rally", "stat": "charisma" }
+]

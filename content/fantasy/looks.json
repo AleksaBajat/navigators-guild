@@ -1,0 +1,40 @@
+[
+  { "id": "loud-sword", "name": "Loud Sword", "slot": "main", "shape": "sword", "main": "e4e8f5", "accent": "e8b84a", "size": 1.0 },
+  { "id": "borrowed-knife", "name": "Borrowed Knife", "slot": "main", "shape": "knife", "main": "dfe6f2", "accent": "7a4a2a", "size": 1.0 },
+  { "id": "grudgehammer", "name": "Grudgehammer", "slot": "main", "shape": "hammer", "main": "8d95a5", "accent": "6b4326", "size": 1.0 },
+  { "id": "patient-bow", "name": "Patient Bow", "slot": "main", "shape": "bow", "main": "a4683a", "accent": "e9e4d0", "size": 1.0 },
+  { "id": "gamblers-axe", "name": "Gambler's Axe", "slot": "main", "shape": "axe", "main": "c9ced9", "accent": "b3303a", "size": 1.0 },
+  { "id": "whisper-staff", "name": "Whisper Staff", "slot": "main", "shape": "staff", "main": "5f4333", "accent": "b36bff", "size": 1.0 },
+  { "id": "ember-sword", "name": "Ember Sword (skin)", "slot": "main", "shape": "sword", "main": "ff8a3c", "accent": "3a2030", "size": 1.15 },
+
+  { "id": "none-off", "name": "Empty", "slot": "off", "shape": "none", "main": "000000", "accent": "000000", "size": 1.0 },
+  { "id": "round-shield", "name": "Round Shield", "slot": "off", "shape": "shield", "main": "7d2f2c", "accent": "d7a548", "size": 1.0 },
+  { "id": "moon-shield", "name": "Moon Shield (skin)", "slot": "off", "shape": "shield", "main": "2c4470", "accent": "dfe8ff", "size": 1.1 },
+
+  { "id": "none-head", "name": "Bare Head", "slot": "head", "shape": "none", "main": "000000", "accent": "000000", "size": 1.0 },
+  { "id": "iron-helm", "name": "Iron Helm", "slot": "head", "shape": "helm", "main": "8c94a3", "accent": "c79a4b", "size": 1.0 },
+  { "id": "horned-helm", "name": "Horned Helm", "slot": "head", "shape": "horned", "main": "6f6a66", "accent": "e8dcc0", "size": 1.0 },
+  { "id": "night-hood", "name": "Night Hood", "slot": "head", "shape": "hood", "main": "4a3560", "accent": "2e2140", "size": 1.0 },
+  { "id": "star-hat", "name": "Star Hat", "slot": "head", "shape": "hat", "main": "31508a", "accent": "f3d26b", "size": 1.0 },
+
+  { "id": "travel-tunic", "name": "Travel Tunic", "slot": "body", "shape": "tunic", "main": "8a2f38", "accent": "e0ac4c", "size": 1.0 },
+  { "id": "leaf-tunic", "name": "Leaf Tunic", "slot": "body", "shape": "tunic", "main": "3d6b52", "accent": "c8b070", "size": 1.0 },
+  { "id": "martyrs-plate", "name": "Martyr's Plate", "slot": "body", "shape": "plate", "main": "7f8898", "accent": "b8863e", "size": 1.0 },
+  { "id": "tide-robe", "name": "Tide Robe", "slot": "body", "shape": "robe", "main": "33597a", "accent": "cfe0ee", "size": 1.0 },
+
+  { "id": "none-back", "name": "No Cloak", "slot": "back", "shape": "none", "main": "000000", "accent": "000000", "size": 1.0 },
+  { "id": "red-cloak", "name": "Red Cloak", "slot": "back", "shape": "cloak", "main": "7c2430", "accent": "4b1420", "size": 1.0 },
+  { "id": "dusk-cloak", "name": "Dusk Cloak", "slot": "back", "shape": "cloak", "main": "3b3560", "accent": "221e3c", "size": 1.0 },
+
+  { "id": "thug-club", "name": "Nail Club", "slot": "main", "shape": "club", "main": "7a5233", "accent": "c9ced9", "size": 0.9, "wardrobe": false },
+  { "id": "troll-club", "name": "Bridge Post", "slot": "main", "shape": "club", "main": "5a4636", "accent": "8b9a6a", "size": 1.3, "wardrobe": false },
+  { "id": "ember-club", "name": "Burning Post", "slot": "main", "shape": "club", "main": "3a2a28", "accent": "ff7a2c", "size": 1.3, "wardrobe": false },
+  { "id": "bandit-hood", "name": "Bandit Hood", "slot": "head", "shape": "hood", "main": "4a4030", "accent": "2f281f", "size": 1.0, "wardrobe": false },
+  { "id": "hexer-hood", "name": "Hexer Hood", "slot": "head", "shape": "hood", "main": "5b2f86", "accent": "371a56", "size": 1.0, "wardrobe": false },
+  { "id": "padded-coat", "name": "Padded Coat", "slot": "body", "shape": "tunic", "main": "6d5a3c", "accent": "9c3a2c", "size": 1.0, "wardrobe": false },
+  { "id": "hexer-robe", "name": "Hexer Robe", "slot": "body", "shape": "robe", "main": "4d2873", "accent": "c98a4a", "size": 1.0, "wardrobe": false },
+  { "id": "moss-rags", "name": "Moss Rags", "slot": "body", "shape": "tunic", "main": "5b6b45", "accent": "7f8f5a", "size": 1.0, "wardrobe": false },
+  { "id": "ash-rags", "name": "Ash Rags", "slot": "body", "shape": "tunic", "main": "40353a", "accent": "ff8a3c", "size": 1.0, "wardrobe": false },
+  { "id": "bandit-bow", "name": "Bandit Bow", "slot": "main", "shape": "bow", "main": "5d4030", "accent": "d8d0b8", "size": 0.9, "wardrobe": false },
+  { "id": "slinger-coat", "name": "Slinger Coat", "slot": "body", "shape": "tunic", "main": "4c5a4a", "accent": "b08a4a", "size": 1.0, "wardrobe": false }
+]

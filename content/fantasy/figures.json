@@ -1,0 +1,12 @@
+[
+  { "id": "brunna", "race": "Dwarf", "scale": 1.35, "looks": ["grudgehammer", "none-off", "iron-helm", "martyrs-plate", "none-back"] },
+  { "id": "skib", "race": "Goblin", "scale": 1.4, "looks": ["borrowed-knife", "none-off", "night-hood", "leaf-tunic", "dusk-cloak"] },
+  { "id": "ilvane", "race": "Elf", "scale": 1.3, "looks": ["patient-bow", "none-off", "none-head", "tide-robe", "none-back"] },
+  { "id": "tomas", "race": "Human", "scale": 1.35, "looks": ["loud-sword", "round-shield", "none-head", "travel-tunic", "red-cloak"] },
+
+  { "id": "thug", "race": "Brute", "scale": 1.4, "looks": ["thug-club", "none-off", "bandit-hood", "padded-coat", "none-back"] },
+  { "id": "hexer", "race": "Human", "scale": 1.35, "looks": ["whisper-staff", "none-off", "hexer-hood", "hexer-robe", "none-back"] },
+  { "id": "bridge-troll", "race": "Troll", "scale": 1.7, "skin": "5f7f74", "looks": ["troll-club", "none-off", "none-head", "moss-rags", "none-back"] },
+  { "id": "cinder-troll", "race": "Troll", "scale": 1.7, "skin": "74382c", "looks": ["ember-club", "none-off", "horned-helm", "ash-rags", "none-back"] },
+  { "id": "slinger", "race": "Human", "scale": 1.3, "looks": ["bandit-bow", "none-off", "bandit-hood", "slinger-coat", "none-back"] }
+]

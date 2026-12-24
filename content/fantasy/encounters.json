@@ -1,0 +1,5 @@
+[
+  { "id": "toll-gang", "name": "The Toll Gang", "intro": "Three bandits step out from under the bridge.", "monsters": ["thug", "thug", "hexer"] },
+  { "id": "bridge-troll", "name": "Bridge Troll", "intro": "A Bridge Troll blocks the way.", "monsters": ["bridge-troll"] },
+  { "id": "cinder-troll", "name": "Cinder Troll", "intro": "A Cinder Troll melts its way out of the snow.", "monsters": ["cinder-troll"] }
+]

@@ -1,0 +1,10 @@
+[
+  { "id": "grudgehammer", "name": "Grudgehammer", "level": 1, "dice": "1d8", "flavor": "It remembers names.",
+    "text": "+2 damage against whoever hit you last", "effect": { "kind": "grudge", "amount": 2 } },
+  { "id": "borrowed-knife", "name": "Borrowed Knife", "level": 1, "dice": "2d3", "flavor": "The owner has not noticed yet.",
+    "text": "+3 damage if you were not hurt since your last turn", "effect": { "kind": "unhurt", "amount": 3 } },
+  { "id": "patient-bow", "name": "Patient Bow", "level": 1, "dice": "1d6", "flavor": "It has never once been early.",
+    "text": "If you used Guard last turn, your Aimed Shot cannot miss", "effect": { "kind": "patient" } },
+  { "id": "loud-sword", "name": "Loud Sword", "level": 1, "dice": "1d6", "flavor": "It introduces itself.",
+    "text": "On a hit, you may make the enemy target you next", "effect": { "kind": "taunt" } }
+]

@@ -1,0 +1,22 @@
+[
+  { "id": "brunna", "name": "Brunna", "race": "Dwarf",
+    "stats": { "strength": 3, "dexterity": 0, "constitution": 3, "intelligence": 0, "wisdom": 1, "charisma": 0 },
+    "weapon": "grudgehammer", "abilities": ["hammer-blow", "forge-breath", "shield-wall"],
+    "bonusAction": { "name": "Shove", "text": "push it off balance", "stat": "strength" },
+    "raceAbility": { "id": "hold-the-line", "name": "Hold the Line", "text": "take the next attack aimed at one ally" } },
+  { "id": "skib", "name": "Skib", "race": "Goblin",
+    "stats": { "strength": 0, "dexterity": 3, "constitution": 1, "intelligence": 1, "wisdom": 0, "charisma": 2 },
+    "weapon": "borrowed-knife", "abilities": ["backstab", "stolen-wand", "smoke"],
+    "bonusAction": { "name": "Dirty Trick", "text": "throw sand in its eyes", "stat": "dexterity" },
+    "raceAbility": { "id": "slip-away", "name": "Slip Away", "text": "avoid the next attack that hits you" } },
+  { "id": "ilvane", "name": "Ilvane", "race": "Elf",
+    "stats": { "strength": 0, "dexterity": 2, "constitution": 0, "intelligence": 3, "wisdom": 2, "charisma": 0 },
+    "weapon": "patient-bow", "abilities": ["aimed-shot", "frost-bolt", "mend"],
+    "bonusAction": { "name": "Find the Gap", "text": "point out a gap in its guard", "stat": "wisdom" },
+    "raceAbility": { "id": "foresight", "name": "Foresight", "text": "learn how one creature reacts to one type, then still act" } },
+  { "id": "tomas", "name": "Tomas", "race": "Human",
+    "stats": { "strength": 2, "dexterity": 0, "constitution": 1, "intelligence": 0, "wisdom": 1, "charisma": 3 },
+    "weapon": "loud-sword", "abilities": ["bold-swing", "rebuke", "rally"],
+    "bonusAction": { "name": "Insult", "text": "make it lose its temper", "stat": "charisma" },
+    "raceAbility": { "id": "second-try", "name": "Second Try", "text": "if a roll fails this turn, reroll it" } }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "bridge-troll", "name": "Bridge Troll", "family": "troll", "level": 1,
+    "clue": "Its wet hide smokes where the campfire sparks landed.",
+    "hp": 66, "defense": 12, "toHit": 5, "initiative": -1,
+    "openings": {"strength": 17, "dexterity": 11, "wisdom": 12, "charisma": 10},
+    "reactions": {"Fire": "weak", "Spirit": "weak", "Blunt": "resistant", "Frost": "resistant", "Lightning": "immune"},
+    "moves": [
+      {"id": "smash", "name": "Smash", "target": "one", "dice": "2d6+5", "weight": 1},
+      {"id": "sweep", "name": "Sweep", "target": "all", "dice": "2d4+3", "weight": 1}
+    ],
+    "traits": [{"kind": "regenerate", "amount": 9, "stoppedBy": "Fire"}]
+  },
+  {
+    "id": "cinder-troll", "name": "Cinder Troll", "family": "troll", "level": 1,
+    "clue": "Its cracked hide glows from the inside. The snow around it never settles.",
+    "hp": 76, "defense": 12, "toHit": 5, "initiative": 0,
+    "openings": {"strength": 17, "dexterity": 13, "wisdom": 10, "charisma": 13},
+    "reactions": {"Frost": "weak", "Blunt": "weak", "Blade": "resistant", "Fire": "immune"},
+    "moves": [
+      {"id": "smash", "name": "Smash", "target": "one", "dice": "2d6+6", "weight": 1},
+      {"id": "eruption", "name": "Eruption", "target": "all", "dice": "2d4+4", "weight": 1}
+    ],
+    "traits": [{"kind": "regenerate", "amount": 8, "stoppedBy": "Frost"}]
+  },
+  {
+    "id": "thug", "name": "Bandit Thug", "family": "thug", "level": 1,
+    "clue": "Barefoot and shivering, but wrapped in thick padding.",
+    "hp": 32, "defense": 11, "toHit": 5, "initiative": 1,
+    "openings": {"strength": 13, "dexterity": 12, "wisdom": 12, "charisma": 9},
+    "reactions": {"Frost": "weak", "Blunt": "resistant"},
+    "moves": [
+      {"id": "club", "name": "Club", "target": "one", "dice": "1d8+6", "weight": 1}
+    ],
+    "traits": []
+  },
+  {
+    "id": "hexer", "name": "Bandit Hexer", "family": "hexer", "level": 1,
+    "clue": "Copper charms cover her coat. She whispers, and something whispers back.",
+    "hp": 22, "defense": 13, "toHit": 4, "initiative": 2,
+    "openings": {"strength": 9, "dexterity": 13, "wisdom": 14, "charisma": 15},
+    "reactions": {"Lightning": "weak", "Spirit": "immune"},
+    "moves": [
+      {"id": "hex", "name": "Hex", "target": "one", "dice": "1d4+2", "weight": 1},
+      {"id": "war-whisper", "name": "War Whisper", "target": "allies", "empower": 6, "weight": 2}
+    ],
+    "traits": []
+  }
+]

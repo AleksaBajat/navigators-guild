@@ -1,0 +1,23 @@
+{
+  "blade":    { "files": ["blade_"], "volume": 1.0 },
+  "blunt":    { "files": ["blunt_"], "volume": 1.0 },
+  "arrow":    { "files": ["clothBelt"], "volume": 1.0 },
+  "spell":    { "files": ["impactGlass_light"], "volume": 0.6 },
+  "frost":    { "files": ["impactGlass_heavy"], "volume": 0.7 },
+  "wind":     { "files": ["cloth1", "cloth2", "cloth3"], "volume": 1.0 },
+  "block":    { "files": ["impactPlate_heavy"], "volume": 0.6 },
+  "big":      { "files": ["impactMining"], "volume": 0.9 },
+  "parry":    { "files": ["parry_"], "volume": 0.9 },
+  "dodge":    { "files": ["cloth1", "cloth2", "cloth3"], "volume": 1.0 },
+  "react":    { "files": ["impactPlate_medium"], "volume": 0.7 },
+  "cancel":   { "files": ["impactGlass_medium"], "volume": 0.8 },
+  "charge":   { "files": ["impactBell_heavy"], "volume": 0.6 },
+  "shield":   { "files": ["impactPlate_medium"], "volume": 0.5 },
+  "heal":     { "files": ["bookFlip"], "volume": 1.0 },
+  "step":     { "files": ["footstep_wood"], "volume": 0.5 },
+  "fall":     { "files": ["impactSoft_heavy"], "volume": 1.0 },
+  "turn":     { "files": ["metalClick"], "volume": 1.0 },
+  "card":     { "files": ["bookPlace"], "volume": 0.3 },
+  "win":      { "files": ["handleCoins"], "volume": 1.0 },
+  "lose":     { "files": ["doorClose"], "volume": 0.9 }
+}
